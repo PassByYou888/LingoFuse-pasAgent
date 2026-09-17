@@ -6,6 +6,37 @@
 
 ---
 
+## 🌟 v2 / v3 分支说明（先读这一段）
+
+pasAgent 现有**两个平行分支**：
+
+| 分支 | 仓库 | 定位 | 推荐给 |
+|:----:|------|------|--------|
+| **v2**（本仓库） | [LingoFuse-pasAgent](https://github.com/PassByYou888/LingoFuse-pasAgent) | **纯文本智能体**：文字问答、工具调用 | 只需要**文字能力**的存量 Pascal 系统 |
+| **v3** ⭐ | [LingoFuse-pasAgent-v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3) | **多模态智能体**：文字 + 图片 + 双语言代码生成 + 250+ 后端 | 需要**多模态 / 图像识别 / 语音 / 双语言代码生成**的新项目 |
+
+> ### 🎯 如果你需要以下能力，请直接访问 **v3**：
+>
+> - 🖼️ **多模态支持**——图片问答（图表分析、截图理解、扫描件处理）
+> - 👁️ **图像识别**——VLM（视觉语言模型）加载与转发
+> - 🎙️ **语音**（路线图中）——ASR / TTS 集成计划
+> - ⭐ **双语言代码生成**——一份声明同时生成 **Pascal + Python** 工具提供者
+> - 🔌 **250+ 后端兼容**（v2 为 129+）
+> - 🏗️ **四大核心应用组件**叙事（v2 为三种服务端叙事）
+>
+> 👉 **v3 仓库**：<https://github.com/PassByYou888/LingoFuse-pasAgent-v3>
+> 👉 **v3 预编译包**：<https://github.com/PassByYou888/LingoFuse-pasAgent-v3/releases/tag/pre_build>
+
+**v2 与 v3 的关系**：
+
+- **v3 是 v2 的平行分支**，不是替代。**v2 仍然可用、仍然维护**。
+- **v2 面向纯文本场景**；**v3 面向多模态协作场景**。
+- 两者的**核心 SDK**（`llm_client.pas` / `llm_client_v3.pas`）、**信标协议**、**工具声明规范**保持兼容。
+- 如果你的项目**只需要文字问答 + 工具调用**，继续用 **v2**。
+- 如果你需要**多模态能力**或**双语言代码生成**，请迁移到 **v3**。
+
+---
+
 > ## 🚀 新手用户看这里！
 >
 > 不想折腾编译和环境配置？**直接下载预编译包**：
@@ -43,6 +74,8 @@ Pascal 生态中已有多个 AI 智能体方案，它们在定位和适用场景
 | **保姆级教程** | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
 | **许可证** | **MIT** | 开源 | Apache 2.0 | 开源 | 开源 | 开源 |
 
+> 💡 **v3 新增能力**（多模态、双语言代码生成、250+ 后端）见 [v3 仓库](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)。
+
 ### 一句话对比
 
 | 方案 | 一句话 |
@@ -55,6 +88,8 @@ Pascal 生态中已有多个 AI 智能体方案，它们在定位和适用场景
 | **Daofy** | 让 AI **编译 Delphi 项目并查询知识库** |
 
 > **结论**：如果你需要**将 AI 能力快速、低成本、低侵入地注入到现有 Pascal 生产系统**，pasAgent 是目前最具工程化价值的选择。
+>
+> 需要**多模态 / 图像识别 / 语音**等能力？请使用 **[pasAgent v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)**。
 
 ---
 
@@ -124,6 +159,33 @@ flowchart LR
     style C fill:#5B2C6F,stroke:#321640,stroke-width:3px,color:#FFFFFF
     style D fill:#B7791F,stroke:#7E5109,stroke-width:3px,color:#FFFFFF
 ```
+
+### 目的 5：需要多模态 / 图像识别 / 语音 🆕
+
+**请使用 [pasAgent v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)** —— v3 是专为多模态场景设计的平行分支。
+
+```mermaid
+flowchart LR
+    A["🖥️ 你的程序<br/>文字 + 图片"] -->|"generate + attachments"| B["🔴 v3：llm_proxy_tool<br/>（LTB）"]
+    B -->|"原样转发"| C["🔌 VLM 后端<br/>LM Studio + mmproj"]
+    C -->|"识别图片"| D["返回文字回答"]
+
+    style A fill:#1A5490,stroke:#0D2F52,stroke-width:3px,color:#FFFFFF
+    style B fill:#922B21,stroke:#5A1A14,stroke-width:4px,color:#FFFFFF
+    style C fill:#1E8449,stroke:#0E4D2A,stroke-width:3px,color:#FFFFFF
+    style D fill:#B7791F,stroke:#7E5109,stroke-width:3px,color:#FFFFFF
+```
+
+| v3 新增能力 | 说明 |
+|------------|------|
+| 🖼️ **多模态（文字 + 图片）** | 同一服务端、同一会话，混合处理 |
+| 👁️ **VLM 加载与转发** | 支持 mmproj 视觉编码器 |
+| 🎙️ **语音**（路线图中） | ASR / TTS 集成计划 |
+| ⭐ **双语言代码生成** | 一份声明 → Pascal + Python 工具提供者 |
+| 🔌 **250+ 后端兼容** | 相比 v2 的 129+ 大幅扩展 |
+| 🏗️ **四大核心应用组件** | 更清晰的应用层叙事 |
+
+👉 **v3 仓库**：<https://github.com/PassByYou888/LingoFuse-pasAgent-v3>
 
 ---
 
@@ -241,7 +303,9 @@ flowchart LR
 
 每一层可独立查看 · 编辑 · 导出 · 喂给 LLM 修正 · 回退重走。**主链路完全确定性**，不依赖 LLM 随机性。
 
-详细说明：[code_generate_mcp.md](code_generate_mcp.md)  
+> 💡 **v3 新增**：Layer 4 现在**同时输出 Pascal + Python** 两种工具提供者。详见 [v3 的 code_generate_mcp.md](https://github.com/PassByYou888/LingoFuse-pasAgent-v3/blob/main/code_generate_mcp.md)。
+
+详细说明：[code_generate_mcp.md](code_generate_mcp.md)
 声明规范：[pascal_code_mcp_rule.md](pascal_code_mcp_rule.md) · [C_code_mcp_rule.md](C_code_mcp_rule.md)
 
 > **注意**：`code_decl_to_mcp.exe` 的源码不在本仓库中，本仓库仅提供手册与规范。请从预编译发布页获取。
@@ -263,6 +327,8 @@ flowchart LR
 | `llm_test.exe` | **LLM 测试客户端**：命令行交互式 REPL | 调试 LLM 的你 |
 | `bridge.exe` | **HTTP 桥接网关**：让浏览器 / Node / PHP 访问 | Web 生态的你 |
 | `HealthCheck.exe` | **健康检查**：快速验证环境 | 首次部署的你 |
+
+> 💡 **v3 新增组件**：`llm_client_v3.pas`（Pascal SDK）、`llm_tool_v3.exe`（GUI 演示客户端）。详见 [v3 仓库](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)。
 
 ---
 
@@ -347,6 +413,13 @@ flowchart TB
 
 > **历史文档**：`Qwen2.5-7B-Instruct-Q4_K_M.md` 已不再作为默认模型，仅作历史参考。新项目请使用 NVIDIA Nemotron 模型。
 
+### v3 分支文档（多模态 / 图像 / 语音）
+
+- 🌟 **[v3 仓库主页](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)** —— 多模态智能体分支。
+- 🖼️ **[v3 推荐模型（Nemotron Omni 多模态）](https://github.com/PassByYou888/LingoFuse-pasAgent-v3/blob/main/NVIDIA-Nemotron-3-Nano-Omni-30B-A3B-Reasoning-UD-IQ4_XS.md)** —— 下载与部署指南。
+- 🅿️ **[v3 Pascal 集成指南](https://github.com/PassByYou888/LingoFuse-pasAgent-v3/blob/main/Pascal_Integration_Guide.md)** —— 六大场景切入。
+- ⭐ **[v3 代码生成器手册](https://github.com/PassByYou888/LingoFuse-pasAgent-v3/blob/main/code_generate_mcp.md)** —— Pascal + Python 双语言输出。
+
 ---
 
 ## 🛡️ 稳定性：为长时间运行而设计
@@ -394,6 +467,21 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 - ✅ **社区驱动**：决策来自社区贡献者
 - ✅ **透明开发**：源码全公开，构建可复现
 
+### 分支关系
+
+| 分支 | 仓库 | 定位 | 状态 |
+|:----:|------|------|:----:|
+| **v2** | [LingoFuse-pasAgent](https://github.com/PassByYou888/LingoFuse-pasAgent) | **纯文本智能体** | ✅ **仍维护** |
+| **v3** | [LingoFuse-pasAgent-v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3) | **多模态智能体** | 🚀 **活跃开发** |
+
+**v3 是 v2 的平行分支，不是替代**：
+
+- v2 面向**纯文本场景**——文字问答、工具调用、本地推理。
+- v3 面向**多模态协作**——文字 + 图片、双语言代码生成、250+ 后端。
+- 二者共享**信标协议**、**工具声明规范**，客户端代码可以平滑迁移。
+- 如果你的项目**只需要文字能力**，继续用 **v2** 即可。
+- 如果需要**多模态 / 图像识别 / 语音 / 双语言代码生成**，请迁移到 **[v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)**。
+
 ---
 
 ## ❓ 常见问题
@@ -412,6 +500,11 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 | LLM 体系文档在哪里？ | 全部在 **[`src/`](src/)** 目录下 |
 | 代码生成器的源码在哪？ | **不在本仓库中**，本仓库仅提供手册。请从预编译发布页获取 `code_decl_to_mcp.exe` |
 | 能长时间跑吗？ | **能**。专门做过加固：单 worker 串行、双条件回收、句柄自动回收、异常隔离。**实测可稳定处理数万条交互命令或 function call** |
+| **我需要多模态 / 图像识别 / 语音** | ✅ **请使用 [pasAgent v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)** —— v3 是专为多模态场景设计的平行分支 |
+| **v2 和 v3 什么关系？** | **平行分支**。v2 面向纯文本；v3 面向多模态。v2 仍然维护 |
+| **我应该选哪个？** | 只要文字 → **v2**；需要图片 / 语音 / 双语言代码生成 → **[v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)** |
+| **能从 v2 迁移到 v3 吗？** | ✅ 可以。两者共享信标协议与工具声明规范，客户端代码平滑迁移 |
+| **v3 的预编译包在哪？** | <https://github.com/PassByYou888/LingoFuse-pasAgent-v3/releases/tag/pre_build> |
 
 ---
 
@@ -419,7 +512,7 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 
 **老张（QQ: 600585）**
 
-看不惯跨语言调用得写一箩筐胶水代码，干脆撸了 LingoFuse；又看不惯 Pascal 老代码接不进 AI 时代，顺手撸了 pasAgent。
+看不惯跨语言调用得写一箩筐胶水代码，干脆撸了 LingoFuse；又看不惯 Pascal 老代码接不进 AI 时代，顺手撸了 pasAgent；还看不惯 AI 只能理解文字，于是 v3 走上了多模态之路。
 
 欢迎反馈、建议、PR。
 
@@ -428,6 +521,19 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 ## 📄 许可证
 
 **MIT** —— 自由使用、修改、分发。
+
+---
+
+## 🔗 快速链接
+
+| 资源 | 链接 |
+|------|------|
+| **v2 仓库**（本仓库） | <https://github.com/PassByYou888/LingoFuse-pasAgent> |
+| **v2 预编译包** | <https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build> |
+| **v3 仓库**（多模态） | <https://github.com/PassByYou888/LingoFuse-pasAgent-v3> |
+| **v3 预编译包** | <https://github.com/PassByYou888/LingoFuse-pasAgent-v3/releases/tag/pre_build> |
+| **LingoFuse 核心仓库** | <https://github.com/PassByYou888/LingoFuse> |
+| **zIPC（进程通信）** | <https://github.com/PassByYou888/zIPC> |
 
 ---
 
