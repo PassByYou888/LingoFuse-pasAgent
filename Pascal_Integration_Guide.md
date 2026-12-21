@@ -102,7 +102,7 @@ flowchart LR
 
 ### 第 1 步：下载预编译包
 
-👉 **直接下载**：[pre_build 发布页](https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build)  
+👉 **直接下载**：[pre_build 发布页](https://gitee.com/passbyyou888/LingoFuse-pasAgent/releases/tag/pre_build)  
 解压到比如 `C:\Temp\temp2`。
 
 > 🟢 **预编译包内置所有所需文件**：Pascal 编译好的 EXE、Python 编译好的 EXE、运行时 DLL、示例工具提供者。  
@@ -237,10 +237,10 @@ end;
 
 它属于 **LingoFuse 核心仓库**：
 
-- **仓库地址**：[github.com/PassByYou888/LingoFuse](https://github.com/PassByYou888/LingoFuse)
+- **仓库地址**：[gitee.com/passbyyou888/lingo-fuse](https://gitee.com/passbyyou888/lingo-fuse)
 - **克隆方式**（必须带 `--recursive`）：
   ```bash
-  git clone --recursive https://github.com/PassByYou888/LingoFuse.git
+  git clone --recursive https://gitee.com/passbyyou888/lingo-fuse.git
   ```
 - **在核心仓库中的位置**：搜索 `llm_client.pas`，通常在 Pascal 客户端目录下
 
@@ -398,7 +398,7 @@ end;
 | 属性 | 值 |
 |------|-----|
 | **源码位置** | 🔴 **不在本仓库**。属于 LingoFuse 核心仓库 |
-| **获取方式** | [预编译发布页](https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build) 下载 `code_decl_to_mcp.exe` |
+| **获取方式** | [预编译发布页](https://gitee.com/passbyyou888/LingoFuse-pasAgent/releases/tag/pre_build) 下载 `code_decl_to_mcp.exe` |
 | **界面技术** | Lazarus LCL（跨平台 Pascal GUI） |
 | **输入** | Pascal 声明 / C 头文件原型 |
 | **输出** | 完整的工具提供者 `.pas` 单元 |
@@ -545,7 +545,7 @@ flowchart LR
 所有 Pascal EXE 运行都需要 **`LingoFuse64.dll`** / **`liblingofuse.so`**：
 
 ```bash
-git clone --recursive https://github.com/PassByYou888/LingoFuse.git
+git clone --recursive https://gitee.com/passbyyou888/lingo-fuse.git
 # 然后将 LingoFuse/Binary 目录加入系统 PATH
 ```
 
@@ -622,14 +622,14 @@ flowchart LR
 
 > 🔴 **本仓库不含**。请到 **LingoFuse 核心仓库**获取：
 > ```bash
-> git clone --recursive https://github.com/PassByYou888/LingoFuse.git
+> git clone --recursive https://gitee.com/passbyyou888/lingo-fuse.git
 > ```
 > 搜索 `llm_client.pas` 即可找到。
 
 ### Q4：`code_decl_to_mcp` 的源码在哪里？
 
 > 🔴 **本仓库不含**。**源码属于 LingoFuse 核心仓库**，不公开。
-> 预编译版本请到 [pre_build 发布页](https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build) 下载。
+> 预编译版本请到 [pre_build 发布页](https://gitee.com/passbyyou888/LingoFuse-pasAgent/releases/tag/pre_build) 下载。
 
 ### Q5：130+ 智能体后端具体怎么配置？
 
@@ -689,7 +689,7 @@ flowchart LR
 
 | 资源 | 说明 |
 |------|------|
-| [LingoFuse 主仓库](https://github.com/PassByYou888/LingoFuse) | `llm_client.pas` 等 Pascal 客户端源码 |
+| [LingoFuse 主仓库](https://gitee.com/passbyyou888/lingo-fuse) | `llm_client.pas` 等 Pascal 客户端源码 |
 | [zIPC 仓库](https://github.com/PassByYou888/zIPC) | 进程通信组件 |
 
 ---

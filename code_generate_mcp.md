@@ -37,7 +37,7 @@ flowchart LR
 
 **一句话**：**把 Pascal/C 的函数声明，自动变成 AI 可调用的 MCP 工具**——**同时输出 Pascal 和 Python 两种工具提供者**。
 
-> **⚠️ 工具源码归属**：本仓库（`LingoFuse-pasAgent`）**只提供** `code_decl_to_mcp` 的**使用手册**（本文档）和**声明规范**（`pascal_code_mcp_rule.md`、`C_code_mcp_rule.md`），**不包含**该工具的 Pascal 源码（`Z.Pascal_Func_Tool.pas`、`pascal_func_model.pas`、`pas_mcp_generator_tool.pas`、`py_mcp_generator_tool.pas`）。这些源码属于 **LingoFuse 核心仓库**（[github.com/PassByYou888/LingoFuse](https://github.com/PassByYou888/LingoFuse)）。若需使用该工具，请从预编译发布页获取 `code_decl_to_mcp.exe`。
+> **⚠️ 工具源码归属**：本仓库（`LingoFuse-pasAgent`）**只提供** `code_decl_to_mcp` 的**使用手册**（本文档）和**声明规范**（`pascal_code_mcp_rule.md`、`C_code_mcp_rule.md`），**不包含**该工具的 Pascal 源码（`Z.Pascal_Func_Tool.pas`、`pascal_func_model.pas`、`pas_mcp_generator_tool.pas`、`py_mcp_generator_tool.pas`）。这些源码属于 **LingoFuse 核心仓库**（[gitee.com/passbyyou888/lingo-fuse](https://gitee.com/passbyyou888/lingo-fuse)）。若需使用该工具，请从预编译发布页获取 `code_decl_to_mcp.exe`。
 
 ---
 

@@ -231,14 +231,14 @@ pip install pyinstaller
 
 ## 四、获取 LingoFuse 动态库
 
-所有 EXE 和 Python 脚本运行时都需要 **LingoFuse 动态库**。该库不包含在本仓库中，需从 [LingoFuse 仓库](https://github.com/PassByYou888/LingoFuse) 获取。
+所有 EXE 和 Python 脚本运行时都需要 **LingoFuse 动态库**。该库不包含在本仓库中，需从 [LingoFuse 仓库](https://gitee.com/passbyyou888/lingo-fuse) 获取。
 
 ### 4.1 推荐部署方法：加入系统 PATH
 
 1. 克隆 LingoFuse 仓库（需 `--recursive` 拉取子模块）：
 
 ```bash
-git clone --recursive https://github.com/PassByYou888/LingoFuse.git
+git clone --recursive https://gitee.com/passbyyou888/lingo-fuse.git
 ```
 
 2. 将 LingoFuse 的 `Binary` 目录（或放置动态库的目录）加入系统 `PATH`。

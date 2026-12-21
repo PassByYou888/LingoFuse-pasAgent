@@ -825,7 +825,7 @@ mindmap
 
 ## 六、客户端详解
 
-> **重要提示**：**Pascal 客户端源码不在本仓库中**。本仓库是 `LingoFuse-pasAgent`，包含 Python 组件（`llm_*.py`）、Pascal 服务端示例（`pascal_agent_*.lpr`）、MCP 网关（`mcp_api_tool.py`）及其配套文档。**Pascal GUI 客户端**（`llm_client.pas`、`llm_tool_frm.pas` 等）属于 **LingoFuse 核心仓库**，需从 [github.com/PassByYou888/LingoFuse](https://github.com/PassByYou888/LingoFuse) 获取。
+> **重要提示**：**Pascal 客户端源码不在本仓库中**。本仓库是 `LingoFuse-pasAgent`，包含 Python 组件（`llm_*.py`）、Pascal 服务端示例（`pascal_agent_*.lpr`）、MCP 网关（`mcp_api_tool.py`）及其配套文档。**Pascal GUI 客户端**（`llm_client.pas`、`llm_tool_frm.pas` 等）属于 **LingoFuse 核心仓库**，需从 [gitee.com/passbyyou888/lingo-fuse](https://gitee.com/passbyyou888/lingo-fuse) 获取。
 
 ### 6.1 Python 客户端：llm_test.exe
 
@@ -1261,7 +1261,7 @@ mindmap
 
 ## 十二、文档索引（同目录）
 
-> **重要说明**：本仓库（`LingoFuse-pasAgent`）只包含下表中「本仓库」相关的文档。`llm_client.pas`、`llm_tool_frm.pas` 等 **Pascal GUI 客户端源码**属于 **LingoFuse 核心仓库**（[github.com/PassByYou888/LingoFuse](https://github.com/PassByYou888/LingoFuse)），不在本仓库中。
+> **重要说明**：本仓库（`LingoFuse-pasAgent`）只包含下表中「本仓库」相关的文档。`llm_client.pas`、`llm_tool_frm.pas` 等 **Pascal GUI 客户端源码**属于 **LingoFuse 核心仓库**（[gitee.com/passbyyou888/lingo-fuse](https://gitee.com/passbyyou888/lingo-fuse)），不在本仓库中。
 
 | 文档 | 说明 | 归属 |
 |------|------|------|

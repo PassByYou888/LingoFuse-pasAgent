@@ -643,7 +643,7 @@ if Cli.Connected and Cli.LF_Service_Info_Is_Onlne and Cli.Service_Info.Find_API(
 
 ### 9.4 发布物
 
-- **预编译包**：[pre_build 发布页](https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build)
+- **预编译包**：[pre_build 发布页](https://gitee.com/passbyyou888/LingoFuse-pasAgent/releases/tag/pre_build)
 - **仓库信息**：Description 和 Topics 已优化，提升可发现性。
 
 ---

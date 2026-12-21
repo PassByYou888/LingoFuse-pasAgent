@@ -1089,7 +1089,7 @@ flowchart TD
 
 ### 13.1 Pascal 客户端修复历程
 
-> **注意**：Pascal 客户端源码（`llm_client.pas`、`llm_tool_frm.pas`）位于 **LingoFuse 核心仓库**（[github.com/PassByYou888/LingoFuse](https://github.com/PassByYou888/LingoFuse)），**不在本仓库**（`LingoFuse-pasAgent`）中。
+> **注意**：Pascal 客户端源码（`llm_client.pas`、`llm_tool_frm.pas`）位于 **LingoFuse 核心仓库**（[gitee.com/passbyyou888/lingo-fuse](https://gitee.com/passbyyou888/lingo-fuse)），**不在本仓库**（`LingoFuse-pasAgent`）中。
 
 ```mermaid
 flowchart TB
@@ -1546,7 +1546,7 @@ flowchart TB
 | `LingoFuse_LLM_Pitfalls_For_AI.md` | 踩坑大全，症状-根因-正确做法 |
 | `llama_cpp_python_guide.md` | `llama-cpp-python` 安装与使用 |
 
-> **归属提醒**：`llm_client.pas`、`llm_tool_frm.pas` 等 **Pascal GUI 客户端源码**属于 **LingoFuse 核心仓库**（[github.com/PassByYou888/LingoFuse](https://github.com/PassByYou888/LingoFuse)），不在本仓库中。
+> **归属提醒**：`llm_client.pas`、`llm_tool_frm.pas` 等 **Pascal GUI 客户端源码**属于 **LingoFuse 核心仓库**（[gitee.com/passbyyou888/lingo-fuse](https://gitee.com/passbyyou888/lingo-fuse)），不在本仓库中。
 
 ---
 

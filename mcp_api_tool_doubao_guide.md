@@ -118,7 +118,7 @@ flowchart LR
 
 ### 关于 LingoFuse 动态库
 
-预编译包应已内置 `LingoFuse64.dll` 和 `z_ipc_64.dll` 等运行库。若你解压后看不到它们，可能是打包时被放在了子目录里，或者你需要从 [LingoFuse 预编译包发布页](https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build) 单独下载并放到 `C:\Temp\temp2` 目录。
+预编译包应已内置 `LingoFuse64.dll` 和 `z_ipc_64.dll` 等运行库。若你解压后看不到它们，可能是打包时被放在了子目录里，或者你需要从 [LingoFuse 预编译包发布页](https://gitee.com/passbyyou888/LingoFuse-pasAgent/releases/tag/pre_build) 单独下载并放到 `C:\Temp\temp2` 目录。
 
 ---
 

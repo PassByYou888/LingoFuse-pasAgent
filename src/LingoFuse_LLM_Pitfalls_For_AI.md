@@ -40,7 +40,7 @@ AI 检索时可直接搜关键词（如 `client_name`、`var/out`、`Streaming s
 
 **仓库归属说明**：
 
-- 本文档中提到的 **Pascal GUI 客户端**（`llm_client.pas`、`llm_tool_frm.pas`、`llm_tool_frm.lfm`）属于 **LingoFuse 核心仓库**（[github.com/PassByYou888/LingoFuse](https://github.com/PassByYou888/LingoFuse)），**不在本仓库**（`LingoFuse-pasAgent`）。
+- 本文档中提到的 **Pascal GUI 客户端**（`llm_client.pas`、`llm_tool_frm.pas`、`llm_tool_frm.lfm`）属于 **LingoFuse 核心仓库**（[gitee.com/passbyyou888/lingo-fuse](https://gitee.com/passbyyou888/lingo-fuse)），**不在本仓库**（`LingoFuse-pasAgent`）。
 - 本仓库包含：Python 组件（`llm_*.py`）、MCP 网关（`mcp_api_tool.py`）、LTB（`llm_proxy_tool.py`）、Pascal 服务端示例（`pascal_agent_*.lpr`）。
 - 读者若在 `src/` 下找不到 `llm_client.pas` 等文件，请到核心仓库查找。
 
@@ -1737,7 +1737,7 @@ flowchart LR
 | `LingoFuse_LLM_Service_Work_Summary.md` | LLM 工具链版本演进与架构决策（历史参考） |
 | `llama_cpp_python_guide.md` | `llama-cpp-python` 安装与使用 |
 
-> **归属提醒**：`llm_client.pas`、`llm_tool_frm.pas` 等 **Pascal GUI 客户端源码**属于 **LingoFuse 核心仓库**（[github.com/PassByYou888/LingoFuse](https://github.com/PassByYou888/LingoFuse)），不在本仓库中。
+> **归属提醒**：`llm_client.pas`、`llm_tool_frm.pas` 等 **Pascal GUI 客户端源码**属于 **LingoFuse 核心仓库**（[gitee.com/passbyyou888/lingo-fuse](https://gitee.com/passbyyou888/lingo-fuse)），不在本仓库中。
 
 ---
 

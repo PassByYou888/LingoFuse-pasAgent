@@ -141,7 +141,7 @@ LingoFuse-pasAgent\
 - **没有** `llm-service\` 子目录。所有 `llm_*.py` 都直接位于 `src\`。
 - **没有** `tools\` 子目录。代码生成器 `code_decl_to_mcp` 的**源码未包含在本仓库中**，只有使用手册 `code_generate_mcp.md`（根目录）。若要使用该工具，请参考手册获取独立发布版本。
 - 所有 LLM 生态文档（`LingoFuse_LLM_*.md`、`llama_cpp_python_guide.md`）位于 `src\` 下。
-- **LingoFuse 核心库文件**（如 `Z.LingoFuse_Core.pas`、`Z.LingoFuse_Export.pas`、`Z.Pascal_Func_Tool.pas`、`pascal_func_model.pas`、`pas_mcp_generator_tool.pas`、`llm_client.pas`）**均不在本仓库中**，需从 [LingoFuse 仓库](https://github.com/PassByYou888/LingoFuse) 获取。
+- **LingoFuse 核心库文件**（如 `Z.LingoFuse_Core.pas`、`Z.LingoFuse_Export.pas`、`Z.Pascal_Func_Tool.pas`、`pascal_func_model.pas`、`pas_mcp_generator_tool.pas`、`llm_client.pas`）**均不在本仓库中**，需从 [LingoFuse 仓库](https://gitee.com/passbyyou888/lingo-fuse) 获取。
 
 ---
 
@@ -398,7 +398,7 @@ flowchart TB
 1. 克隆 LingoFuse 仓库（需 `--recursive` 拉取子模块）：
 
 ```bash
-git clone --recursive https://github.com/PassByYou888/LingoFuse.git
+git clone --recursive https://gitee.com/passbyyou888/lingo-fuse.git
 ```
 
 2. 将 LingoFuse 的 `Binary` 目录（或包含 `LingoFuse64.dll` 的目录）加入系统 `PATH`：
