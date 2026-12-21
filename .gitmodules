@@ -1,0 +1,3 @@
+[submodule "zNetV2"]
+	path = zNetV2
+	url = https://github.com/PassByYou888/zNetV2.git
