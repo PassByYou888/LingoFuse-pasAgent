@@ -719,11 +719,8 @@ else:
 **根因**：  
 最初代码只在**脚本同目录**找模板。但实际布局是：
 
-```
-src/
-├── chat_template.jinja     ← 模板在这里
-└── llm_service.py          ← 脚本也在这里
-```
+- `src/chat_template.jinja` — 模板在这里
+- `src/llm_service.py` — 脚本也在这里
 
 > **注**：v3.3 起，`llm_service.py` **不再搜索目录**，只有显式 `--chat-template` 才加载模板文件。本坑主要针对 v3.2 及之前的版本，或用户自定义了搜索逻辑的情况。
 
