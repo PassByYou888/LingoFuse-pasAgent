@@ -103,14 +103,14 @@ flowchart LR
 ### 第 1 步：下载预编译包
 
 👉 **直接下载**：[pre_build 发布页](https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build)  
-解压到比如 `C:\Temp\temp2`。
+解压到比如 `<temp>\temp2`。
 
 > 🟢 **预编译包内置所有所需文件**：Pascal 编译好的 EXE、Python 编译好的 EXE、运行时 DLL、示例工具提供者。  
 > 🔴 **不需要装 Delphi、不需要装 Lazarus、不需要装 Python**——只要 Windows 10/11。
 
 ### 第 2 步：启动 Pascal 三大件
 
-在 `C:\Temp\temp2` 目录打开 **三个** CMD 窗口，依次执行：
+在 `<temp>\temp2` 目录打开 **三个** CMD 窗口，依次执行：
 
 | 窗口 | 命令 | 作用 |
 |:---:|------|------|

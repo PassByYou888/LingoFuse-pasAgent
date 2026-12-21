@@ -245,7 +245,7 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 
    - **Windows**（PowerShell，临时）：
      ```powershell
-     $env:PATH = "D:\path\to\LingoFuse\Binary;$env:PATH"
+     $env:PATH = "<workspace>\to\LingoFuse\Binary;$env:PATH"
      ```
    - **Windows**（永久）：系统属性 → 环境变量 → 编辑 `Path`。
    - **Linux / macOS**：
@@ -290,14 +290,14 @@ flowchart TD
 
 - 下载 Lazarus 安装包：[lazarus-ide.org](https://lazarus-ide.org)
 - 推荐版本：**Lazarus 4.8** 或更高，自带 FPC 3.2.2+
-- 安装时建议将 Lazarus 安装到 `C:\lazarus`
+- 安装时建议将 Lazarus 安装到 `<Lazarus>`
 
 ### 5.2 配置环境变量
 
 将 Lazarus 的 FPC 目录添加到系统 `PATH`，例如：
 
 ```cmd
-set PATH=C:\lazarus\fpc\3.2.2\bin\x86_64-win64;%PATH%
+set PATH=<Lazarus>\fpc\3.2.2\bin\x86_64-win64;%PATH%
 ```
 
 ### 5.3 验证编译环境

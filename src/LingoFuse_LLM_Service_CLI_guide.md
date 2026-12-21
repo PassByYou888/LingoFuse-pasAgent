@@ -59,7 +59,7 @@ flowchart LR
 **Windows（PowerShell）**：
 
 ```powershell
-cd C:\Temp\temp2
+cd <temp>\temp2
 .\llm_service.exe
 ```
 
@@ -129,7 +129,7 @@ NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.gguf
 **Windows（PowerShell）**：
 
 ```powershell
-cd C:\Temp\temp2
+cd <temp>\temp2
 .\llm_service.exe
 ```
 
@@ -228,7 +228,7 @@ flowchart LR
 **Windows（PowerShell）**：
 
 ```powershell
-.\llm_service.exe --model-path D:\models\qwen2.5-7b.gguf
+.\llm_service.exe --model-path <models>\qwen2.5-7b.gguf
 ```
 
 **Linux（Shell）**：
@@ -640,7 +640,7 @@ flowchart TB
 
 | 环境变量 | 对应参数 | 示例值 |
 |----------|----------|--------|
-| `LLM_MODEL_PATH` | `--model-path` | `D:\models\qwen.gguf` |
+| `LLM_MODEL_PATH` | `--model-path` | `<models>\qwen.gguf` |
 | `LLM_CONTEXT_SIZE` | `--context-size` | `8192` |
 | `LLM_MAX_TOKENS` | `--max-tokens` | `2048` |
 | `LLM_THREADS` | `--threads` | `8` |
@@ -914,7 +914,7 @@ flowchart LR
 Get-ChildItem *.gguf
 
 # 或用绝对路径启动
-.\llm_service.exe --model-path D:\models\NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.gguf
+.\llm_service.exe --model-path <models>\NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.gguf
 ```
 
 **Linux（Shell）**：
@@ -935,7 +935,7 @@ ls -lh *.gguf
 
 ```powershell
 # 把动态库所在目录加入临时 PATH
-$env:PATH = "D:\LingoFuse\Binary;$env:PATH"
+$env:PATH = "<lingofuse-root>\Binary;$env:PATH"
 .\llm_service.exe
 ```
 

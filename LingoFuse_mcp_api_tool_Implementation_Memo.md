@@ -540,9 +540,9 @@ sequenceDiagram
 {
   "mcpServers": {
     "pascal-backend": {
-      "command": "C:\\Python314\\python.exe",
+      "command": "<Python>\python.exe",
       "args": [
-        "D:\\LingoFuse-pasAgent\\src\\mcp_api_tool.py",
+        "<lingofuse-root>\src\mcp_api_tool.py",
         "--endpoint", "ipc:agent",
         "--timeout", "5000",
         "--reg-agent-app", "reg_agent",
@@ -550,7 +550,7 @@ sequenceDiagram
         "--agent-main-api", "agent_main",
         "--agent-log-api", "agent_log",
         "--transport", "stdio",
-        "--log-file", "D:\\LingoFuse-pasAgent\\src\\mcp_configs\\mcp_api_tool.log"
+        "--log-file", "<lingofuse-root>\src\mcp_configs\mcp_api_tool.log"
       ],
       "env": {
         "LINGOFUSE_ENDPOINT": "ipc:agent"
@@ -566,9 +566,9 @@ sequenceDiagram
 
 ```json
 "args": [
-  "D:\\LingoFuse-pasAgent\\src\\mcp_api_proxy.py",
-  "C:\\Python314\\python.exe",
-  "D:\\LingoFuse-pasAgent\\src\\mcp_api_tool.py",
+  "<lingofuse-root>\src\mcp_api_proxy.py",
+  "<Python>\python.exe",
+  "<lingofuse-root>\src\mcp_api_tool.py",
   "--endpoint", "ipc:agent",
   ...
 ]
