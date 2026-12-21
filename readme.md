@@ -10,10 +10,9 @@
 
 pasAgent 现有**两个平行分支**：
 
-| 分支 | 仓库 | 定位 | 推荐给 |
-|:----:|------|------|--------|
-| **v2**（本仓库） | [LingoFuse-pasAgent](https://github.com/PassByYou888/LingoFuse-pasAgent) | **纯文本智能体**：文字问答、工具调用 | 只需要**文字能力**的存量 Pascal 系统 |
-| **v3** ⭐ | [LingoFuse-pasAgent-v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3) | **多模态智能体**：文字 + 图片 + 双语言代码生成 + 250+ 后端 | 需要**多模态 / 图像识别 / 语音 / 双语言代码生成**的新项目 |
+**v2（本仓库）**：仓库：[LingoFuse-pasAgent](https://github.com/PassByYou888/LingoFuse-pasAgent)；定位：**纯文本智能体**：文字问答、工具调用；推荐给：只需要**文字能力**的存量 Pascal 系统。
+
+**v3 ⭐**：仓库：[LingoFuse-pasAgent-v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)；定位：**多模态智能体**：文字 + 图片 + 双语言代码生成 + 250+ 后端；推荐给：需要**多模态 / 图像识别 / 语音 / 双语言代码生成**的新项目。
 
 > ### 🎯 如果你需要以下能力，请直接访问 **v3**：
 >
@@ -61,31 +60,41 @@ Pascal 生态中已有多个 AI 智能体方案，它们在定位和适用场景
 
 ### 方案能力矩阵
 
-| 能力 | **pasAgent** | PasClaw | MCP server Delphi | MakerAI Suite | Tina4 Pascal MCP | Daofy |
-|:---|:---:|:---:|:---:|:---:|:---:|:---:|
-| **从声明自动生成工具** | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| **服务端代管工具执行** | ✅ | ❌ | ❌ | ✅ | ❌ | ❌ |
-| **客户端零改动** | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| **跨语言通信层** | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| **多轮工具循环** | ✅ | ✅ | ✅ | ✅ | ❌ | ❌ |
-| **会话持久化** | ✅ | ✅ | ❌ | ✅ | ❌ | ❌ |
-| **129+ 后端兼容** | ✅ | ❌ | 有限 | ✅ | ❌ | ❌ |
-| **预编译包** | ✅ | ❌ | ❌ | ❌ | ✅ | ✅ |
-| **保姆级教程** | ✅ | ❌ | ❌ | ❌ | ❌ | ❌ |
-| **许可证** | **MIT** | 开源 | Apache 2.0 | 开源 | 开源 | 开源 |
+**从声明自动生成工具**：✅ pasAgent；❌ PasClaw、MCP server Delphi、MakerAI Suite、Tina4 Pascal MCP、Daofy。
+
+**服务端代管工具执行**：✅ pasAgent、MakerAI Suite；❌ PasClaw、MCP server Delphi、Tina4 Pascal MCP、Daofy。
+
+**客户端零改动**：✅ pasAgent；❌ PasClaw、MCP server Delphi、MakerAI Suite、Tina4 Pascal MCP、Daofy。
+
+**跨语言通信层**：✅ pasAgent；❌ PasClaw、MCP server Delphi、MakerAI Suite、Tina4 Pascal MCP、Daofy。
+
+**多轮工具循环**：✅ pasAgent、PasClaw、MCP server Delphi、MakerAI Suite；❌ Tina4 Pascal MCP、Daofy。
+
+**会话持久化**：✅ pasAgent、PasClaw、MakerAI Suite；❌ MCP server Delphi、Tina4 Pascal MCP、Daofy。
+
+**129+ 后端兼容**：✅ pasAgent、MakerAI Suite；❌ PasClaw、Tina4 Pascal MCP、Daofy；MCP server Delphi：有限。
+
+**预编译包**：✅ pasAgent、Tina4 Pascal MCP、Daofy；❌ PasClaw、MCP server Delphi、MakerAI Suite。
+
+**保姆级教程**：✅ pasAgent；❌ PasClaw、MCP server Delphi、MakerAI Suite、Tina4 Pascal MCP、Daofy。
+
+**许可证**：pasAgent：**MIT**；PasClaw：开源；MCP server Delphi：Apache 2.0；MakerAI Suite：开源；Tina4 Pascal MCP：开源；Daofy：开源。
 
 > 💡 **v3 新增能力**（多模态、双语言代码生成、250+ 后端）见 [v3 仓库](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)。
 
 ### 一句话对比
 
-| 方案 | 一句话 |
-|:---|:---|
-| **pasAgent** | 给你的**存量 Pascal 系统**装配 AI 神经中枢，客户端零改动 |
-| **PasClaw** | 构建一个**全新的 Pascal 智能体**，从零开始 |
-| **MCP server Delphi** | 给 Delphi 项目提供**全栈 MCP 工具包** |
-| **MakerAI Suite** | Delphi 的**企业级 AI 应用开发生态** |
-| **Tina4 Pascal MCP** | 让 AI **编译、运行、测试** Pascal 程序 |
-| **Daofy** | 让 AI **编译 Delphi 项目并查询知识库** |
+**pasAgent**：一句话：给你的**存量 Pascal 系统**装配 AI 神经中枢，客户端零改动。
+
+**PasClaw**：一句话：构建一个**全新的 Pascal 智能体**，从零开始。
+
+**MCP server Delphi**：一句话：给 Delphi 项目提供**全栈 MCP 工具包**。
+
+**MakerAI Suite**：一句话：Delphi 的**企业级 AI 应用开发生态**。
+
+**Tina4 Pascal MCP**：一句话：让 AI **编译、运行、测试** Pascal 程序。
+
+**Daofy**：一句话：让 AI **编译 Delphi 项目并查询知识库**。
 
 > **结论**：如果你需要**将 AI 能力快速、低成本、低侵入地注入到现有 Pascal 生产系统**，pasAgent 是目前最具工程化价值的选择。
 >
@@ -176,14 +185,17 @@ flowchart LR
     style D fill:#B7791F,stroke:#7E5109,stroke-width:3px,color:#FFFFFF
 ```
 
-| v3 新增能力 | 说明 |
-|------------|------|
-| 🖼️ **多模态（文字 + 图片）** | 同一服务端、同一会话，混合处理 |
-| 👁️ **VLM 加载与转发** | 支持 mmproj 视觉编码器 |
-| 🎙️ **语音**（路线图中） | ASR / TTS 集成计划 |
-| ⭐ **双语言代码生成** | 一份声明 → Pascal + Python 工具提供者 |
-| 🔌 **250+ 后端兼容** | 相比 v2 的 129+ 大幅扩展 |
-| 🏗️ **四大核心应用组件** | 更清晰的应用层叙事 |
+**🖼️ 多模态（文字 + 图片）**：同一服务端、同一会话，混合处理。
+
+**👁️ VLM 加载与转发**：支持 mmproj 视觉编码器。
+
+**🎙️ 语音（路线图中）**：ASR / TTS 集成计划。
+
+**⭐ 双语言代码生成**：一份声明 → Pascal + Python 工具提供者。
+
+**🔌 250+ 后端兼容**：相比 v2 的 129+ 大幅扩展。
+
+**🏗️ 四大核心应用组件**：更清晰的应用层叙事。
 
 👉 **v3 仓库**：<https://github.com/PassByYou888/LingoFuse-pasAgent-v3>
 
@@ -314,19 +326,27 @@ flowchart LR
 
 ## 📦 组件清单
 
-| 组件 | 作用 | 谁关心 |
-|------|------|--------|
-| `pascal_agent_service.exe` | **信标**：登记和发现所有工具 | 部署服务的你 |
-| `pascal_agent_api.exe` | **工具提供者示例**：把 Pascal 函数注册为工具 | 写 Pascal 的你 |
-| `mcp_api_tool.exe` | **MCP 网关**：路径 A，翻译成 MCP 协议 | 用 MCP 客户端的你 |
-| `mcp_api_proxy.exe` | **MCP 调试代理**：stdio 透明转发 + 日志 | 排查 MCP 握手的你 |
-| `code_decl_to_mcp.exe` | **代码生成器**：从声明一键生成工具提供者单元 | 开发阶段的你 |
-| `llm_service.exe` | **LLM 本地服务**：本地跑 GGUF，完全离线 | 想断网的你 |
-| `llm_proxy.exe` | **LLM 纯转发**：转发到外部后端，只对话 | 只用对话的你 |
-| `llm_proxy_tool.exe`（LTB） | **LLM 工具桥**：转发 + **服务端代管工具执行** | 想让智能体调用工具 API 的你 |
-| `llm_test.exe` | **LLM 测试客户端**：命令行交互式 REPL | 调试 LLM 的你 |
-| `bridge.exe` | **HTTP 桥接网关**：让浏览器 / Node / PHP 访问 | Web 生态的你 |
-| `HealthCheck.exe` | **健康检查**：快速验证环境 | 首次部署的你 |
+**`pascal_agent_service.exe`**：作用：**信标**：登记和发现所有工具；部署服务的你。
+
+**`pascal_agent_api.exe`**：作用：**工具提供者示例**：把 Pascal 函数注册为工具；写 Pascal 的你。
+
+**`mcp_api_tool.exe`**：作用：**MCP 网关**：路径 A，翻译成 MCP 协议；用 MCP 客户端的你。
+
+**`mcp_api_proxy.exe`**：作用：**MCP 调试代理**：stdio 透明转发 + 日志；排查 MCP 握手的你。
+
+**`code_decl_to_mcp.exe`**：作用：**代码生成器**：从声明一键生成工具提供者单元；开发阶段的你。
+
+**`llm_service.exe`**：作用：**LLM 本地服务**：本地跑 GGUF，完全离线；想断网的你。
+
+**`llm_proxy.exe`**：作用：**LLM 纯转发**：转发到外部后端，只对话；只用对话的你。
+
+**`llm_proxy_tool.exe`（LTB）**：作用：**LLM 工具桥**：转发 + **服务端代管工具执行**；想让智能体调用工具 API 的你。
+
+**`llm_test.exe`**：作用：**LLM 测试客户端**：命令行交互式 REPL；调试 LLM 的你。
+
+**`bridge.exe`**：作用：**HTTP 桥接网关**：让浏览器 / Node / PHP 访问；Web 生态的你。
+
+**`HealthCheck.exe`**：作用：**健康检查**：快速验证环境；首次部署的你。
 
 > 💡 **v3 新增组件**：`llm_client_v3.pas`（Pascal SDK）、`llm_tool_v3.exe`（GUI 演示客户端）。详见 [v3 仓库](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)。
 
@@ -393,11 +413,11 @@ flowchart TB
 
 **三种服务端命令行手册**：
 
-| 服务端 | 手册 | 什么时候用 |
-|--------|------|-----------|
-| 🟢 `llm_service.exe` | [LingoFuse_LLM_Service_CLI_guide.md](src/LingoFuse_LLM_Service_CLI_guide.md) | **本地加载 GGUF 模型推理** |
-| 🟣 `llm_proxy.exe` | [LingoFuse_LLM_Proxy_CLI_Guide.md](src/LingoFuse_LLM_Proxy_CLI_Guide.md) | **纯文本转发，只对话** |
-| 🔴 `llm_proxy_tool.exe`（LTB） | **[LingoFuse_LLM_Proxy_Tool_CLI_Guide.md](src/LingoFuse_LLM_Proxy_Tool_CLI_Guide.md)** | **转发 + 服务端工具执行，让智能体调用 tools API** |
+**🟢 `llm_service.exe`**：手册：[LingoFuse_LLM_Service_CLI_guide.md](src/LingoFuse_LLM_Service_CLI_guide.md)；什么时候用：**本地加载 GGUF 模型推理**。
+
+**🟣 `llm_proxy.exe`**：手册：[LingoFuse_LLM_Proxy_CLI_Guide.md](src/LingoFuse_LLM_Proxy_CLI_Guide.md)；什么时候用：**纯文本转发，只对话**。
+
+**🔴 `llm_proxy_tool.exe`（LTB）**：手册：**[LingoFuse_LLM_Proxy_Tool_CLI_Guide.md](src/LingoFuse_LLM_Proxy_Tool_CLI_Guide.md)**；什么时候用：**转发 + 服务端工具执行，让智能体调用 tools API**。
 
 **其他**：
 
@@ -469,10 +489,9 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 
 ### 分支关系
 
-| 分支 | 仓库 | 定位 | 状态 |
-|:----:|------|------|:----:|
-| **v2** | [LingoFuse-pasAgent](https://github.com/PassByYou888/LingoFuse-pasAgent) | **纯文本智能体** | ✅ **仍维护** |
-| **v3** | [LingoFuse-pasAgent-v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3) | **多模态智能体** | 🚀 **活跃开发** |
+**v2**：仓库：[LingoFuse-pasAgent](https://github.com/PassByYou888/LingoFuse-pasAgent)；定位：**纯文本智能体**；✅ **仍维护**。
+
+**v3**：仓库：[LingoFuse-pasAgent-v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)；定位：**多模态智能体**；🚀 **活跃开发**。
 
 **v3 是 v2 的平行分支，不是替代**：
 
@@ -486,25 +505,39 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 
 ## ❓ 常见问题
 
-| 问题 | 回答 |
-|------|------|
-| 需要懂 MCP 协议吗？ | **不需要**，写 Pascal 就行 |
-| 只支持豆包吗？ | **支持所有 MCP 客户端**：豆包 / LM Studio / Claude / Continue.dev / Jan / DeepSeek |
-| 只能做加减乘除吗？ | **任何 Pascal 函数**：数据库、文件、硬件、GUI…… |
-| 需要联网吗？ | **不需要**，所有组件本地运行。若使用 `llm_proxy` / `llm_proxy_tool` 转发云端 API 则需联网 |
-| 我的函数操作 UI 能接入吗？ | **能**，生成代码预留主线程同步接口 |
-| 客户端不支持 MCP 工具怎么办？ | **用 `llm_proxy_tool.exe`**（路径 B），服务端会代管工具调用 |
-| 三种 LLM 服务端能同时跑吗？ | **默认不能**（共享同一端点）。要共存须改 `--endpoint` + `--app-name` |
-| 缺 DLL 又不想编译？ | **去[预编译包发布页](https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build)下载，解压即用** |
-| 如何让 AI 自动调用工具？ | 路径 A：启动 `mcp_api_tool`；路径 B：启动 `llm_proxy_tool` |
-| LLM 体系文档在哪里？ | 全部在 **[`src/`](src/)** 目录下 |
-| 代码生成器的源码在哪？ | **不在本仓库中**，本仓库仅提供手册。请从预编译发布页获取 `code_decl_to_mcp.exe` |
-| 能长时间跑吗？ | **能**。专门做过加固：单 worker 串行、双条件回收、句柄自动回收、异常隔离。**实测可稳定处理数万条交互命令或 function call** |
-| **我需要多模态 / 图像识别 / 语音** | ✅ **请使用 [pasAgent v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)** —— v3 是专为多模态场景设计的平行分支 |
-| **v2 和 v3 什么关系？** | **平行分支**。v2 面向纯文本；v3 面向多模态。v2 仍然维护 |
-| **我应该选哪个？** | 只要文字 → **v2**；需要图片 / 语音 / 双语言代码生成 → **[v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)** |
-| **能从 v2 迁移到 v3 吗？** | ✅ 可以。两者共享信标协议与工具声明规范，客户端代码平滑迁移 |
-| **v3 的预编译包在哪？** | <https://github.com/PassByYou888/LingoFuse-pasAgent-v3/releases/tag/pre_build> |
+**需要懂 MCP 协议吗？**：**不需要**，写 Pascal 就行。
+
+**只支持豆包吗？**：**支持所有 MCP 客户端**：豆包 / LM Studio / Claude / Continue.dev / Jan / DeepSeek。
+
+**只能做加减乘除吗？**：**任何 Pascal 函数**：数据库、文件、硬件、GUI……。
+
+**需要联网吗？**：**不需要**，所有组件本地运行。若使用 `llm_proxy` / `llm_proxy_tool` 转发云端 API 则需联网。
+
+**我的函数操作 UI 能接入吗？**：**能**，生成代码预留主线程同步接口。
+
+**客户端不支持 MCP 工具怎么办？**：**用 `llm_proxy_tool.exe`**（路径 B），服务端会代管工具调用。
+
+**三种 LLM 服务端能同时跑吗？**：**默认不能**（共享同一端点）。要共存须改 `--endpoint` + `--app-name`。
+
+**缺 DLL 又不想编译？**：**去[预编译包发布页](https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build)下载，解压即用**。
+
+**如何让 AI 自动调用工具？**：路径 A：启动 `mcp_api_tool`；路径 B：启动 `llm_proxy_tool`。
+
+**LLM 体系文档在哪里？**：全部在 **[`src/`](src/)** 目录下。
+
+**代码生成器的源码在哪？**：**不在本仓库中**，本仓库仅提供手册。请从预编译发布页获取 `code_decl_to_mcp.exe`。
+
+**能长时间跑吗？**：**能**。专门做过加固：单 worker 串行、双条件回收、句柄自动回收、异常隔离。**实测可稳定处理数万条交互命令或 function call**。
+
+**我需要多模态 / 图像识别 / 语音**：✅ **请使用 [pasAgent v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)** —— v3 是专为多模态场景设计的平行分支。
+
+**v2 和 v3 什么关系？**：**平行分支**。v2 面向纯文本；v3 面向多模态。v2 仍然维护。
+
+**我应该选哪个？**：只要文字 → **v2**；需要图片 / 语音 / 双语言代码生成 → **[v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)**。
+
+**能从 v2 迁移到 v3 吗？**：✅ 可以。两者共享信标协议与工具声明规范，客户端代码平滑迁移。
+
+**v3 的预编译包在哪？**：<https://github.com/PassByYou888/LingoFuse-pasAgent-v3/releases/tag/pre_build>。
 
 ---
 
@@ -518,22 +551,25 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 
 ---
 
-## 📄 许可证
+## 📄 版权与授权协议
 
-**MIT** —— 自由使用、修改、分发。
+本仓库的 Pascal 智能体源码、示例与文档由老张（PassByYou888）编写，按根目录 [`LICENSE`](LICENSE) 的 **MIT License** 发布；再分发时保留版权声明与许可声明。
 
----
+本仓库不随仓打包第三方源码、二进制库或模型权重。运行所需的 LingoFuse 原生库（MIT）、zIPC（MIT）、LingoFuse-pasAgent-v3 等属于独立项目，分别适用各自许可；文档提到的第三方 LLM 服务与模型权重按对应发布方许可另行获取。
 
 ## 🔗 快速链接
 
-| 资源 | 链接 |
-|------|------|
-| **v2 仓库**（本仓库） | <https://github.com/PassByYou888/LingoFuse-pasAgent> |
-| **v2 预编译包** | <https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build> |
-| **v3 仓库**（多模态） | <https://github.com/PassByYou888/LingoFuse-pasAgent-v3> |
-| **v3 预编译包** | <https://github.com/PassByYou888/LingoFuse-pasAgent-v3/releases/tag/pre_build> |
-| **LingoFuse 核心仓库** | <https://github.com/PassByYou888/LingoFuse> |
-| **zIPC（进程通信）** | <https://github.com/PassByYou888/zIPC> |
+**v2 仓库（本仓库）**：<https://github.com/PassByYou888/LingoFuse-pasAgent>。
+
+**v2 预编译包**：<https://github.com/PassByYou888/LingoFuse-pasAgent/releases/tag/pre_build>。
+
+**v3 仓库（多模态）**：<https://github.com/PassByYou888/LingoFuse-pasAgent-v3>。
+
+**v3 预编译包**：<https://github.com/PassByYou888/LingoFuse-pasAgent-v3/releases/tag/pre_build>。
+
+**LingoFuse 核心仓库**：<https://github.com/PassByYou888/LingoFuse>。
+
+**zIPC（进程通信）**：<https://github.com/PassByYou888/zIPC>。
 
 ---
 

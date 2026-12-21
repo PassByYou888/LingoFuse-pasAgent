@@ -77,64 +77,54 @@ flowchart LR
 
 本项目根目录（假设为 `D:\LingoFuse-pasAgent`）的实际布局如下：
 
-```
-LingoFuse-pasAgent\
-├── readme.md
-├── Build_Guide.md                  ← 本文档
-├── Dependency_Installation_Guide.md
-├── mcp_api_tool_doubao_guide.md
-├── NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.md
-├── code_generate_mcp.md
-├── pascal_code_mcp_rule.md
-├── C_code_mcp_rule.md
-├── LingoFuse_mcp_api_tool_Implementation_Memo.md
-├── LingoFuse_Python_Binding_Migration_Record.md
-├── Qwen2.5-7B-Instruct-Q4_K_M.md
-├── Local LLM Agent Handbook CPU First, GPU Optional.md
-├── LICENSE
-└── src\                              ← 所有源码与编译脚本
-    ├── build_mcp_api_tool.ps1        # 编译 mcp_api_tool.exe + mcp_api_proxy.exe
-    ├── build_bridge.ps1              # 编译 bridge.exe（可选）
-    ├── build_llm_service.ps1         # 编译 4 个 LLM EXE（见 3.3 节）
-    ├── build_pascal_agent.bat        # 一键编译所有 Pascal 项目
-    ├── init_env.ps1                  # PowerShell 环境初始化脚本
-    ├── clear_.bat                    # 清理编译中间产物
-    ├── generate_agent_json.py        # MCP 配置生成器
-    ├── language_middleware.py        # MCP 中间件
-    ├── mcp_api_tool.py               # MCP 网关源码
-    ├── mcp_api_proxy.py              # stdio 调试代理
-    ├── llm_service.py                # 本地 LLM 推理服务
-    ├── llm_proxy.py                  # 纯文本代理
-    ├── llm_proxy_tool.py             # 转发 + 服务端侧工具执行（LTB）
-    ├── llm_test.py                   # 交互式测试客户端
-    ├── chat_template.jinja           # Jinja2 聊天模板
-    ├── pascal_agent_service.lpr      # 信标源码
-    ├── pascal_agent_service.lpi      # 信标 Lazarus 项目
-    ├── pascal_agent_api.lpr          # 工具提供者示例源码
-    ├── pascal_agent_api.lpi          # 工具提供者 Lazarus 项目
-    ├── pascal_agent_api_ref_json.md  # agent_main / register_agent 的 JSON 结构详解
-    ├── lingofuse_helper.pas          # 写工具时的辅助单元
-    ├── lingofuse_import.pas          # 导入单元
-    ├── requirements.txt              # Python 依赖清单
-    ├── CreateHealthCheck\            # 环境健康检查 Pascal 项目
-    │   ├── HealthCheck.lpi
-    │   ├── HealthCheck.lpr
-    │   └── ...
-    ├── lingofuse\                    # LingoFuse Python 绑定包
-    │   ├── __init__.py
-    │   ├── core.py / client.py / server.py / bridge.py / errors.py
-    │   ├── _lf_native.py / serializers.py
-    │   ├── test_lingofuse.py / test_bridge.py
-    │   └── Bridge_User_Guide.md
-    └── LingoFuse_LLM_*.md（7 份 LLM 生态文档）：
-        LingoFuse_LLM_Ecosystem_User_Guide.md
-        LingoFuse_LLM_Service_CLI_guide.md
-        LingoFuse_LLM_Proxy_CLI_Guide.md
-        LingoFuse_LLM_Proxy_Compatibility_Guide.md
-        LingoFuse_LLM_Pitfalls_For_AI.md
-        LingoFuse_LLM_Service_Work_Summary.md
-        llama_cpp_python_guide.md
-```
+- `LingoFuse-pasAgent/readme.md`
+- `LingoFuse-pasAgent/Build_Guide.md` — 本文档
+- `LingoFuse-pasAgent/Dependency_Installation_Guide.md`
+- `LingoFuse-pasAgent/mcp_api_tool_doubao_guide.md`
+- `LingoFuse-pasAgent/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.md`
+- `LingoFuse-pasAgent/code_generate_mcp.md`
+- `LingoFuse-pasAgent/pascal_code_mcp_rule.md`
+- `LingoFuse-pasAgent/C_code_mcp_rule.md`
+- `LingoFuse-pasAgent/LingoFuse_mcp_api_tool_Implementation_Memo.md`
+- `LingoFuse-pasAgent/LingoFuse_Python_Binding_Migration_Record.md`
+- `LingoFuse-pasAgent/Qwen2.5-7B-Instruct-Q4_K_M.md`
+- `LingoFuse-pasAgent/Local LLM Agent Handbook CPU First, GPU Optional.md`
+- `LingoFuse-pasAgent/LICENSE`
+- `LingoFuse-pasAgent/src\` — 所有源码与编译脚本
+- `LingoFuse-pasAgent/src\/build_mcp_api_tool.ps1` — 编译 mcp_api_tool.exe + mcp_api_proxy.exe
+- `LingoFuse-pasAgent/src\/build_bridge.ps1` — 编译 bridge.exe（可选）
+- `LingoFuse-pasAgent/src\/build_llm_service.ps1` — 编译 4 个 LLM EXE（见 3.3 节）
+- `LingoFuse-pasAgent/src\/build_pascal_agent.bat` — 一键编译所有 Pascal 项目
+- `LingoFuse-pasAgent/src\/init_env.ps1` — PowerShell 环境初始化脚本
+- `LingoFuse-pasAgent/src\/clear_.bat` — 清理编译中间产物
+- `LingoFuse-pasAgent/src\/generate_agent_json.py` — MCP 配置生成器
+- `LingoFuse-pasAgent/src\/language_middleware.py` — MCP 中间件
+- `LingoFuse-pasAgent/src\/mcp_api_tool.py` — MCP 网关源码
+- `LingoFuse-pasAgent/src\/mcp_api_proxy.py` — stdio 调试代理
+- `LingoFuse-pasAgent/src\/llm_service.py` — 本地 LLM 推理服务
+- `LingoFuse-pasAgent/src\/llm_proxy.py` — 纯文本代理
+- `LingoFuse-pasAgent/src\/llm_proxy_tool.py` — 转发 + 服务端侧工具执行（LTB）
+- `LingoFuse-pasAgent/src\/llm_test.py` — 交互式测试客户端
+- `LingoFuse-pasAgent/src\/chat_template.jinja` — Jinja2 聊天模板
+- `LingoFuse-pasAgent/src\/pascal_agent_service.lpr` — 信标源码
+- `LingoFuse-pasAgent/src\/pascal_agent_service.lpi` — 信标 Lazarus 项目
+- `LingoFuse-pasAgent/src\/pascal_agent_api.lpr` — 工具提供者示例源码
+- `LingoFuse-pasAgent/src\/pascal_agent_api.lpi` — 工具提供者 Lazarus 项目
+- `LingoFuse-pasAgent/src\/pascal_agent_api_ref_json.md` — agent_main / register_agent 的 JSON 结构详解
+- `LingoFuse-pasAgent/src\/lingofuse_helper.pas` — 写工具时的辅助单元
+- `LingoFuse-pasAgent/src\/lingofuse_import.pas` — 导入单元
+- `LingoFuse-pasAgent/src\/requirements.txt` — Python 依赖清单
+- `LingoFuse-pasAgent/src\/CreateHealthCheck\` — 环境健康检查 Pascal 项目
+- `LingoFuse-pasAgent/src\/CreateHealthCheck\/HealthCheck.lpi`
+- `LingoFuse-pasAgent/src\/CreateHealthCheck\/HealthCheck.lpr`
+- `LingoFuse-pasAgent/src\/CreateHealthCheck\/...`
+- `LingoFuse-pasAgent/src\/lingofuse\` — LingoFuse Python 绑定包
+- `LingoFuse-pasAgent/src\/lingofuse\/__init__.py`
+- `LingoFuse-pasAgent/src\/lingofuse\/core.py / client.py / server.py / bridge.py / errors.py`
+- `LingoFuse-pasAgent/src\/lingofuse\/_lf_native.py / serializers.py`
+- `LingoFuse-pasAgent/src\/lingofuse\/test_lingofuse.py / test_bridge.py`
+- `LingoFuse-pasAgent/src\/lingofuse\/Bridge_User_Guide.md`
+- `LingoFuse-pasAgent/src/LingoFuse_LLM_*.md` — 7 份 LLM 生态文档：
 
 **关键说明**：
 
@@ -515,22 +505,19 @@ pip install llama-cpp-python --extra-index-url https://abetlen.github.io/llama-c
 
 最终编译后，建议将所有 EXE 和依赖动态库放在同一目录，以便分发：
 
-```
-src\dist\
-├── LingoFuse64.dll                    # 从 LingoFuse 仓库复制或通过 PATH 提供
-├── z_ipc_64.dll                       # IPC 依赖（从 LingoFuse 仓库获取）
-├── mcp_api_tool.exe
-├── mcp_api_proxy.exe
-├── llm_service.exe
-├── llm_proxy.exe
-├── llm_proxy_tool.exe                 # LTB
-├── llm_test.exe
-├── pascal_agent_service.exe
-├── pascal_agent_api.exe
-├── HealthCheck.exe
-├── NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.gguf    # 可选，用于 llm_service
-└── (配置文件、文档等)
-```
+- `src\dist/LingoFuse64.dll` — 从 LingoFuse 仓库复制或通过 PATH 提供
+- `src\dist/z_ipc_64.dll` — IPC 依赖（从 LingoFuse 仓库获取）
+- `src\dist/mcp_api_tool.exe`
+- `src\dist/mcp_api_proxy.exe`
+- `src\dist/llm_service.exe`
+- `src\dist/llm_proxy.exe`
+- `src\dist/llm_proxy_tool.exe` — LTB
+- `src\dist/llm_test.exe`
+- `src\dist/pascal_agent_service.exe`
+- `src\dist/pascal_agent_api.exe`
+- `src\dist/HealthCheck.exe`
+- `src\dist/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.gguf` — 可选，用于 llm_service
+- `src\dist/(配置文件、文档等)`
 
 > **提示**：`mcp_api_proxy.exe` 在 stdio 调试模式下作为独立的代理进程使用，需要与 `mcp_api_tool.exe` 位于同一目录；它与 `mcp_api_tool.exe` 会一起被 `build_mcp_api_tool.ps1` 打包。
 
