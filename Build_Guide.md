@@ -75,7 +75,7 @@ flowchart LR
 
 ### 1.3 源代码目录结构
 
-本项目根目录（假设为 `D:\LingoFuse-pasAgent`）的实际布局如下：
+本项目根目录（假设为 `<lingofuse-root>`）的实际布局如下：
 
 - `LingoFuse-pasAgent/readme.md`
 - `LingoFuse-pasAgent/Build_Guide.md` — 本文档
@@ -158,7 +158,7 @@ flowchart TB
 **在 `src` 目录打开 PowerShell，依次执行**：
 
 ```powershell
-cd D:\LingoFuse-pasAgent\src
+cd <lingofuse-root>\src
 
 # 1. 安装依赖
 pip install -r requirements.txt
@@ -186,7 +186,7 @@ pip install pyinstaller
 打开 PowerShell，进入 `src` 目录，执行以下命令安装依赖：
 
 ```powershell
-cd D:\LingoFuse-pasAgent\src
+cd <lingofuse-root>\src
 pip install -r requirements.txt
 pip install pyinstaller
 ```
@@ -396,7 +396,7 @@ git clone --recursive https://gitee.com/passbyyou888/lingo-fuse.git
    - **Windows（永久）**：系统属性 → 环境变量 → 编辑 `Path`，添加该目录。
    - **Windows（临时）**：
      ```powershell
-     $env:PATH = "D:\LingoFuse\Binary;$env:PATH"
+     $env:PATH = "<lingofuse-root>\Binary;$env:PATH"
      ```
    - **Linux/macOS**：
      ```bash

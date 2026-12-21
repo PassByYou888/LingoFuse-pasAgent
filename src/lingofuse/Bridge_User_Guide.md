@@ -1239,9 +1239,9 @@ WantedBy=multi-user.target
 ### Windows (Service via `sc.exe` after wrapping with NSSM or WinSW)
 
 ```bat
-nssm install LingoFuseBridge "C:\LingoFuse\bridge.exe" ^
+nssm install LingoFuseBridge "<workspace>\bridge.exe" ^
     "--endpoint" "ipc:compute_grid" ^
-    "--log-file" "C:\LingoFuse\logs\bridge.log"
+    "--log-file" "<workspace>\logs\bridge.log"
 nssm start LingoFuseBridge
 ```
 
@@ -1998,7 +1998,7 @@ bridge.exe ^
 bridge.exe ^
     --endpoint ipc:compute_grid ^
     --host 127.0.0.1 ^
-    --log-file C:\LingoFuse\logs\bridge.log
+    --log-file <workspace>\logs\bridge.log
 
 :: 3. Forward-only mode via environment variable
 set LINGOFUSE_FORWARD_ONLY=1
@@ -2019,7 +2019,7 @@ bridge.exe
 .\bridge.exe `
     --endpoint ipc:compute_grid `
     --host 127.0.0.1 `
-    --log-file C:\LingoFuse\logs\bridge.log
+    --log-file <workspace>\logs\bridge.log
 
 # 3. Forward-only mode via environment variable
 $env:LINGOFUSE_FORWARD_ONLY = "1"

@@ -266,7 +266,7 @@ flowchart TB
 
 ```mermaid
 flowchart LR
-    A["1️⃣ 下载预编译包"] --> B["2️⃣ 解压到<br/>C:\Temp\temp2"]
+    A["1️⃣ 下载预编译包"] --> B["2️⃣ 解压到<br/><temp>\temp2"]
     B --> C["3️⃣ 按 DOUBAO 指南操作"]
     C --> D["🎉 10 分钟<br/>AI 调用 Pascal 工具"]
 

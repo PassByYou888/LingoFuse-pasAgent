@@ -97,7 +97,7 @@ flowchart LR
 
 ## 0. 准备工作（先检查文件齐不齐）
 
-把预编译包解压到一个文件夹（本文档假设是 `C:\Temp\temp2`）。该文件夹里**必须**有以下文件（一个都不能少）：
+把预编译包解压到一个文件夹（本文档假设是 `<temp>\temp2`）。该文件夹里**必须**有以下文件（一个都不能少）：
 
 | 文件名 | 它是干什么的？ | 没有它行吗？ |
 |--------|---------------|-------------|
@@ -118,13 +118,13 @@ flowchart LR
 
 ### 关于 LingoFuse 动态库
 
-预编译包应已内置 `LingoFuse64.dll` 和 `z_ipc_64.dll` 等运行库。若你解压后看不到它们，可能是打包时被放在了子目录里，或者你需要从 [LingoFuse 预编译包发布页](https://gitee.com/passbyyou888/LingoFuse-pasAgent/releases/tag/pre_build) 单独下载并放到 `C:\Temp\temp2` 目录。
+预编译包应已内置 `LingoFuse64.dll` 和 `z_ipc_64.dll` 等运行库。若你解压后看不到它们，可能是打包时被放在了子目录里，或者你需要从 [LingoFuse 预编译包发布页](https://gitee.com/passbyyou888/LingoFuse-pasAgent/releases/tag/pre_build) 单独下载并放到 `<temp>\temp2` 目录。
 
 ---
 
 ## 📂 第一步：打开命令行窗口（CMD）
 
-1. 打开文件夹 `C:\Temp\temp2`。
+1. 打开文件夹 `<temp>\temp2`。
 2. 在文件夹的**地址栏**（就是显示路径的那条白框）里，单击一下，然后输入 `cmd`，按回车。
    - 这时会弹出一个黑底白字的窗口，那就是命令行。
    - **这个窗口不要关，后面所有命令都在这类窗口里敲。**
@@ -178,7 +178,7 @@ pascal_agent_service.exe
 **现在要做什么？**  
 启动第二个程序，它会把“加、减、乘、除”四个工具注册到管理员那里。
 
-**开第二个 CMD 窗口**（跟第一步一样，再进一次 `C:\Temp\temp2`，地址栏输 `cmd`），然后复制粘贴下面命令，按回车：
+**开第二个 CMD 窗口**（跟第一步一样，再进一次 `<temp>\temp2`，地址栏输 `cmd`），然后复制粘贴下面命令，按回车：
 
 ```cmd
 pascal_agent_api.exe
@@ -207,7 +207,7 @@ pascal_agent_api.exe
 
 > **本指南走路径 A**：如果你已经在用 LM Studio，跳过这一步，直接看下方“替代方案”。`llm_service.exe` 是给纯命令行测试或不想用 LM Studio 的用户准备的。
 
-**开第三个 CMD 窗口**，进入 `C:\Temp\temp2`，然后执行：
+**开第三个 CMD 窗口**，进入 `<temp>\temp2`，然后执行：
 
 ```cmd
 llm_service.exe
@@ -238,7 +238,7 @@ llm_service.exe
 
 如果你不想在本地加载大模型（比如内存不够，或者已经装了 LM Studio），可以改用 `llm_proxy.exe`：
 
-**开一个新的 CMD 窗口**，进入 `C:\Temp\temp2`，然后执行：
+**开一个新的 CMD 窗口**，进入 `<temp>\temp2`，然后执行：
 
 ```cmd
 llm_proxy.exe --backend-url http://127.0.0.1:1234/v1
@@ -281,7 +281,7 @@ llm_test.exe
 **现在要做什么？**  
 运行一个一次性命令，它会自动生成所有聊天软件需要的配置文本，你后面直接复制粘贴就行。
 
-**开第四个 CMD 窗口**，进入 `C:\Temp\temp2`，执行：
+**开第四个 CMD 窗口**，进入 `<temp>\temp2`，执行：
 
 ```cmd
 mcp_api_tool.exe --generate-configs
@@ -301,7 +301,7 @@ mcp_api_tool.exe --generate-configs
 **现在要做什么？**  
 启动真正的网关程序，它负责接收聊天软件的请求，然后去问工具管理员要结果。
 
-**开第五个 CMD 窗口**，进入 `C:\Temp\temp2`，执行：
+**开第五个 CMD 窗口**，进入 `<temp>\temp2`，执行：
 
 ```cmd
 mcp_api_tool.exe
@@ -336,7 +336,7 @@ mcp_api_tool.exe
 **具体操作步骤：**
 
 1. **确认你用的是哪个聊天软件**（比如 LM Studio）。
-2. 在 `C:\Temp\temp2\mcp_configs` 文件夹里找到对应的配置文件，比如 `lmstudio_stdio.json`。
+2. 在 `<temp>\temp2\mcp_configs` 文件夹里找到对应的配置文件，比如 `lmstudio_stdio.json`。
 3. 用记事本打开它，**全选、复制**里面的所有内容。
 4. 然后你需要找到聊天软件的配置文件位置（路径见下表）。
 5. 用记事本打开那个配置文件，把复制的内容粘贴进去，保存。
@@ -400,7 +400,7 @@ mcp_api_tool.exe
 mcp_api_proxy.exe mcp_api_tool.exe --debug
 ```
 
-这会启动网关，并在 `C:\Temp\temp2` 目录下生成 `proxy.log` 文件，里面记录了所有收发数据。
+这会启动网关，并在 `<temp>\temp2` 目录下生成 `proxy.log` 文件，里面记录了所有收发数据。
 
 **如果你看不懂日志，直接把 `proxy.log` 的内容截图（或把文件内容复制）发给豆包**，它会告诉你哪里错了。
 
@@ -412,13 +412,13 @@ mcp_api_proxy.exe mcp_api_tool.exe --debug
 **A**：检查 `LingoFuse64.dll` 和 `z_ipc_64.dll` 是否和 exe 在同一目录。如果有了还报错，**拍照发豆包**。
 
 ### Q2：聊天软件看不到工具
-**A**：首先确认信标、注册员、MCP 网关三个窗口都开着（LLM 服务窗口如果不启动 `llm_service.exe` 也没关系，只要 LM Studio 自身能跑就行）；其次检查 `mcp_api_tool` 窗口有无错误；最后确认配置文件中的路径是**绝对路径**（比如 `C:\Temp\temp2\mcp_api_tool.exe`）。如果不确定，**拍配置文件内容发给豆包**。
+**A**：首先确认信标、注册员、MCP 网关三个窗口都开着（LLM 服务窗口如果不启动 `llm_service.exe` 也没关系，只要 LM Studio 自身能跑就行）；其次检查 `mcp_api_tool` 窗口有无错误；最后确认配置文件中的路径是**绝对路径**（比如 `<temp>\temp2\mcp_api_tool.exe`）。如果不确定，**拍配置文件内容发给豆包**。
 
 ### Q3：调用工具超时或返回空
 **A**：可能后端服务没响应。试试加上 `--timeout 10000` 启动 `mcp_api_tool`。还不行，用 `mcp_api_proxy` 抓日志发豆包。
 
 ### Q4：LLM 服务启动报“模型文件未找到”
-**A**：确认 `NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.gguf` 与 `llm_service.exe` 在同一目录 `C:\Temp\temp2`。模型下载方式见同目录下的 **[NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.md](NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.md)**。
+**A**：确认 `NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.gguf` 与 `llm_service.exe` 在同一目录 `<temp>\temp2`。模型下载方式见同目录下的 **[NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.md](NVIDIA-Nemotron-3.5-Lightning-30B-A3B-UD-IQ4_NL.md)**。
 
 ### Q5：LLM 服务启动报“显存不足”或“内存不足”
 **A**：尝试降低上下文大小：
@@ -442,13 +442,13 @@ llm_proxy.exe --backend-url http://127.0.0.1:1234/v1
 
 把这些步骤打印出来，或放在手机旁边：
 
-1. 把预编译包解压到 `C:\Temp\temp2`，确认所有 exe、dll、gguf 都在。
+1. 把预编译包解压到 `<temp>\temp2`，确认所有 exe、dll、gguf 都在。
 2. 开第一个 CMD，运行 `pascal_agent_service.exe` —— 保持开着。
 3. 开第二个 CMD，运行 `pascal_agent_api.exe` —— 保持开着。
 4. 开第三个 CMD，运行 `llm_service.exe`（或 `llm_proxy.exe`）—— 保持开着；若用 LM Studio 自身推理，此步可跳过。
 5. 开第四个 CMD，运行 `mcp_api_tool.exe --generate-configs` —— 会退出，不用管。
 6. 开第五个 CMD，运行 `mcp_api_tool.exe` —— 保持开着。
-7. **拍照问豆包**：“怎么把 `C:\Temp\temp2\mcp_configs` 里的配置装到我的聊天软件里？”然后跟着豆包走。
+7. **拍照问豆包**：“怎么把 `<temp>\temp2\mcp_configs` 里的配置装到我的聊天软件里？”然后跟着豆包走。
 8. 重启聊天软件，测试工具。试着问：“5 加 7 等于几？”
 9. 如果不行，**拍照所有窗口和错误**，发给豆包，直到成功。
 
@@ -456,9 +456,9 @@ llm_proxy.exe --backend-url http://127.0.0.1:1234/v1
 
 ## 📚 相关文档
 
-以下是预编译包 `C:\Temp\temp2` 目录里自带的文档，遇到问题时可以查阅。
+以下是预编译包 `<temp>\temp2` 目录里自带的文档，遇到问题时可以查阅。
 
-> **路径说明**：在源码仓库中，这些文档位于 `src/` 子目录；在预编译包中，它们会被放到与 exe 相同的目录（即 `C:\Temp\temp2`）。以下链接按预编译包中的相对路径书写。
+> **路径说明**：在源码仓库中，这些文档位于 `src/` 子目录；在预编译包中，它们会被放到与 exe 相同的目录（即 `<temp>\temp2`）。以下链接按预编译包中的相对路径书写。
 
 | 文档 | 说明 |
 |------|------|
