@@ -160,7 +160,7 @@ huggingface-cli download unsloth/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-GGUF \
 NVIDIA 官方发布了 **NVFP4** 格式的模型权重，专为 Blackwell 和 Hopper 架构 GPU 优化：
 
 - **模型主页**：[nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4](https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-NVFP4)
-- **支持硬件**：DGX Spark (GB10)、GB200、RTX 5090、H100、H200、A100（通过 W4A16）
+- **支持硬件**：DGX 系列与数据中心级 NVIDIA GPU（通过 W4A16）
 
 > **注意**：NVFP4 是 NVIDIA 专有的 4-bit 浮点格式，**不能直接在 llama.cpp 中加载**。如果您的目标是 CPU 推理或使用 llama.cpp 生态，请选择方式一或方式二的 GGUF 格式。
 
@@ -231,7 +231,7 @@ flowchart LR
 |---|---|
 | IQ4_NL + 8K 上下文，纯 CPU | ~22–24 GB |
 | IQ4_NL + 32K 上下文，纯 CPU | ~26–28 GB |
-| IQ4_NL + 8K 上下文，GPU 全卸载 | ~20 GB 显存 + 少量内存 |
+| IQ4_NL + 8K 上下文，GPU 全卸载 | ~20 GB 级显存 + 少量内存 |
 
 > **提示**：模型本身约 19.7 GB，加上 KV cache 和运行时开销，建议系统内存至少 **32 GB**。
 
@@ -294,7 +294,7 @@ Nemotron 3.5 Lightning **专为智能体设计**。NVIDIA 官方描述其为“�
 
 ### ✅ CPU 推理（约 20 tokens/s）
 
-由于每个 token 仅激活 3B 参数，CPU 推理速度显著优于传统 30B 稠密模型。在支持 AVX2 的现代 CPU（i5-12 代以上 / Ryzen 5000 以上）上，配合合理的线程数设置，可实现**约 15–25 tokens/s** 的生成速度，满足日常对话和智能体调用的实时性需求。
+由于每个 token 仅激活 3B 参数，CPU 推理速度显著优于传统 30B 稠密模型。在支持 AVX2 的现代 CPU上，配合合理的线程数设置，可实现**约 15–25 tokens/s** 的生成速度，满足日常对话和智能体调用的实时性需求。
 
 ### 图 5：与传统 30B 模型的对比
 
