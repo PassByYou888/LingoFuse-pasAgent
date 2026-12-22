@@ -543,21 +543,13 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 
 ---
 
-## 👤 关于作者
-
-**老张（QQ: 600585）**
-
-看不惯跨语言调用得写一箩筐胶水代码，干脆撸了 LingoFuse；又看不惯 Pascal 老代码接不进 AI 时代，顺手撸了 pasAgent；还看不惯 AI 只能理解文字，于是 v3 走上了多模态之路。
-
-欢迎反馈、建议、PR。
-
----
-
 ## 📄 版权与授权协议
 
 本仓库的 Pascal 智能体源码、示例与文档由老张（PassByYou888）编写，按根目录 [`LICENSE`](LICENSE) 的 **MIT License** 发布；再分发时保留版权声明与许可声明。
 
 本仓库不随仓打包第三方源码、二进制库或模型权重。运行所需的 LingoFuse 原生库（MIT）、zIPC（MIT）、LingoFuse-pasAgent-v3 等属于独立项目，分别适用各自许可；文档提到的第三方 LLM 服务与模型权重按对应发布方许可另行获取。
+
+---
 
 ## 🔗 快速链接
 
@@ -579,6 +571,13 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 
 ---
 
+## 项目依赖关系
+
+- 构建与运行所需的工具链、第三方组件与模型等依赖见上文对应章节。
+- 相关仓库与项目：[LingoFuse-pasAgent-v3](https://github.com/PassByYou888/LingoFuse-pasAgent-v3)、[LingoFuse](https://github.com/PassByYou888/LingoFuse)、[zIPC](https://github.com/PassByYou888/zIPC)。
+
+---
+
 ## 技术体系构成
 
 按项目源码文件归类：
@@ -588,6 +587,8 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 - 基础库体系（S01）
 - 对象数据与存储体系（S02）
 - 脚本引擎与 Pascal VM 体系（S08）
+
+---
 
 ## 代码量统计
 
@@ -610,3 +611,13 @@ git clone --recursive https://github.com/PassByYou888/LingoFuse.git
 - DeepSeek（deepseek-v4-pro 白天价）：约 ¥3,059（$431）
 - Claude（Claude Sonnet 5.5/5.6）：约 ¥6,581（$927）
 - GPT（GPT-6.2 Sol）：约 ¥6,581（$927）
+
+---
+
+## 👤 关于作者
+
+**老张（QQ: 600585）**
+
+看不惯跨语言调用得写一箩筐胶水代码，干脆撸了 LingoFuse；又看不惯 Pascal 老代码接不进 AI 时代，顺手撸了 pasAgent；还看不惯 AI 只能理解文字，于是 v3 走上了多模态之路。
+
+欢迎反馈、建议、PR。
