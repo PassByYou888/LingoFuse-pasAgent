@@ -1,0 +1,18 @@
+# Lazarus / Free Pascal build artifacts
+lib/
+*.exe
+*.ppu
+*.o
+*.or
+*.compiled
+*.res
+*.dbg
+*.pdb
+*.dll
+*.so
+*.dylib
+*.a
+
+# Tool and probe outputs
+src/tools/pascal_c_to_mcp/*.exe
+src/CreateHealthCheck/*.exe
