@@ -1,10 +1,55 @@
 # pasAgent — Pascal Client for Z-AgentHub (v1 Lineage)
 
+简体中文 | [English](readme_en.md)
+
 > **开发理念：以人类为中心，借助 AI 的力量。** 离开 AI 之后，人类仍然可以依靠源码、文档和常规工程流程接手并继续开发。
 
 **LingoFuse-pasAgent 是 Z-AgentHub 的 Pascal 官方客户端与工具提供者仓库（v1 线），已移除自建 Python LLM/Agent 服务体系。**
 
 旧的 `llm_service.py`、`llm_proxy.py`、`mcp_api_tool.py`、`language_middleware.py` 与 Python 绑定副本不再随仓库发布。所有模型调用、多模态、结构化输出、会话、任务编排和 MCP 能力统一连接 [Z-AgentHub](https://github.com/PassByYou888/Z-AgentHub)。
+
+---
+
+<!-- z-agenthub-language-fit-start -->
+
+## Pascal v1：老桌面工具不必重写，也能接上 Agent
+
+工厂、诊所和内部团队里，仍有很多 Pascal 工具直接连着串口设备、本地数据库和打印报表。让它们改用另一门语言重写不现实；让 Agent 通过这套已经可信的代码接入，则完全可行。
+
+### v1 客户端让 Pascal 团队能做什么
+
+- 窗体、事件处理和设备代码继续留在 Pascal；把选定动作暴露成原生 LingoFuse 工具，而不是重写应用。
+- 在现有 v1 代码里用 TZAgentHubClient 向 Z-AgentHub 要报表、表单更新或数据库检查，再把结果写回 Pascal。
+- 与 C++、C#、TypeScript、Pascal v3 客户端共享会话，让新的 Web 控制台能和老桌面工具协同。
+
+### 老 Pascal 工具为什么难接
+
+- 多年的事件驱动窗体代码和冗长样板，让每次新集成都比预想多改很多文件。
+- Delphi 与 Free Pascal 方言差异，加上分散的 JSON、HTTP 库，生成的片段经常编不过。
+- 设备和数据库逻辑是有价值、经受过考验的部分，为了接 LLM 把它换掉，等于扔掉最可靠的部分。
+
+### 存量任务：重写风险与 v1 Agent 路径
+
+| 存量任务 | 重写风险 | Pascal v1 路径 |
+| --- | --- | --- |
+| 读取设备状态 | 替换能用的串口代码 | 把现有例程暴露成工具 |
+| 更新窗体 | 在另一套栈里重做 UI | Pascal 应用 Agent 结果 |
+| 打印报表 | 先把数据搬到 Web | 原生报表工具保留 |
+
+### Agent 规划，Pascal 仍然掌控执行
+
+```mermaid
+flowchart TD
+    Operator["操作员说出需求"] --> Hub["Z-AgentHub 规划"]
+    Hub -->|"LingoFuse JSON"| Client["TZAgentHubClient"]
+    Client --> Tool["Pascal v1 工具提供者"]
+    Tool --> Device["串口 / 数据库 / 报表"]
+    Device --> Form["VCL 或 LCL 窗体更新"]
+    Form --> Operator
+    Hub --> Shared["与其他客户端共享会话"]
+```
+
+规划、模型和共享会话归 Z-AgentHub；本 v1 仓库保留原生 Pascal 边界和工具提供者路径。v3 是新的示例线，v1 继续服务现有桌面代码。
 
 ---
 
