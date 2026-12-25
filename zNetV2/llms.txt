@@ -1,0 +1,89 @@
+# ZNetV2
+
+> Pure-Pascal networking and distributed application kernel (Z 系第二代网络与分布式应用内核).
+> Single network interface: CrossSocket-FPC. Dual Delphi and FPC/Lazarus support. MIT licensed.
+
+Repository: https://github.com/PassByYou888/zNetV2
+Release: https://github.com/PassByYou888/zNetV2/releases/tag/v1.0.0
+Project page: https://passbyyou888.github.io/znetv2.html
+Author: 老张 (https://github.com/PassByYou888)
+
+## Critical contract — read first
+
+- ZNetV2 exposes exactly ONE network interface: **CrossSocket-FPC** — a network interface specially optimized and customized for ZNetV2. Its network component architecture is designed for 100,000 concurrent connections; reaching 100,000 is possible at the IOCP/epoll interface level, but that is a theoretical load figure, not a per-machine guarantee. A real machine cannot reach it: a few thousand steady concurrent connections is the practical range, limited by CPU processing/load capacity, memory, disk/storage and other hardware.
+- Legacy interfaces are DELIBERATELY DEPRECATED and are not options: ICS, ICS9, DIOCP, Indy, Synapse, and old CrossSocket.
+- The published `source/Z.Define.inc` is the replacement define from the CodeBuilder directory `ZNetV2_ReplaceCode`; do NOT substitute the development-tree define with legacy interface switches.
+- `Z.Net.PhysicsIO` is the single facade. `TPhysicsServer` and `TPhysicsClient` resolve to `TZNet_Server_FP_CrossSocket` and `TZNet_Client_FP_CrossSocket`.
+- CrossSocket-FPC uses IOCP on Windows, epoll on Linux, and kqueue on BSD/macOS. Application code uses the facade, not platform-specific drivers.
+- For v1.0.0 verification, "passed" means a real compile on the listed toolchains, not a runtime test suite.
+
+## Repository layout
+
+- `source/`: 279 top-level files — primary library (`Z.Core`, `Z.Net`, `Z.Net.C4`, `Z.ZDB2`, `Z.Net.C4_FS3`, etc.)
+- `source/sec/`: 265 files — 261 `sec.*` secondary units plus 4 `Z.MD5_*` files. Secondary units are renamed copies from the ZNet tree produced by PascalUnitRewriteTool (ZNetV2_Secondary_Model.OX2) for built-in/runtime use; the primary tree keeps its original `Z.*` names. A ZNet-based project can be rewritten from `Z.*` to `sec.*` with the same tool, then merged with the secondary library in one Pascal project and statically built without an external dynamic library; this workflow is Pascal-only (Delphi/FPC/Lazarus), other languages still use the dynamic-library/C ABI path (e.g. LingoFuse).
+- `binary/`: 20 files, including external ZDB2 engine libraries under `binary/dll`
+- `convoy/`: 6 files; `fp_compiler_test/`: 4 files
+- `demos/`: 1,039 files — 112 demo projects: `demos/delphi` and `demos/lazarus`, each with 96 `ZNet_Demo` projects and 16 `CrossScoket_Demo` projects; the full gallery of 219 demo screenshots (107 Delphi + 112 Lazarus, quality-50 JPG under `demos/screenshots/`) is embedded with captions at the end of README.md and README_EN.md
+- `docs/`: 11 systematic documents
+
+## Core modules
+
+- **Z.Net** — command model, authentication and heartbeat, control/data dual channels, batched serial packets, bulk streaming send/receive, backpressure/flow control, p2pVM tunnel relay.
+- **Z.Net.C4** — service registration/discovery, DP distributed compute, event bridge, main loop/distributed offload, XNAT address mapping, CPM connection path management, C4 console apps.
+- **Z.ZDB2** — sharded threaded storage engine, `ZDB2.DataSet` datasets and SQL subset, `ZDB2.FileEncoder` large entry storage and Rolling storage.
+- **FS / FS2 / FS3** — distributed file system and cloud-drive layers.
+- **Z.Core** — boot flow, thread pool, `TCompute` / Soft Synchronize, Cadencer, locks and synchronization primitives, FragmentBuffer, MT19937, OpCode, Z.Number, Z.MemoryRaster, etc.
+
+## Quick start
+
+Add `source/` (and optionally `source/sec/`) to the compiler search path. Access networking only through `Z.Net.PhysicsIO`.
+
+FPC 3.2.2 command line:
+
+```text
+fpc -Mdelphi -FuZNetV2\source -FuZNetV2\source\sec -FiZNetV2\source -FUout -oHello.exe Hello.lpr
+```
+
+Minimal unit usage:
+
+```pascal
+uses
+  Z.Core, Z.Status, Z.Net, Z.Net.PhysicsIO;
+
+var
+  Client: TPhysicsClient;
+begin
+  Client := TPhysicsClient.Create(9820, '127.0.0.1', true);
+  // ...
+end;
+```
+
+Delphi: add `source` and `source\sec` to the project search path. Lazarus: use `lazbuild` with equivalent `-Fu` paths. Demo ports start at 9820 and increase by 10 per pair.
+
+## Verification recorded for v1.0.0
+
+- FPC 3.2.2: main library 267,863 lines compiled in 24.8 s; secondary library 255,543 lines compiled in 22.4 s.
+- Delphi 37.0: `demos/delphi/.../_1400_HelloServer` compiled 237,170 lines in 4.31 s, exe 5,944,832 bytes.
+- Lazarus `lazbuild`: `ZNet_Demo` 96/96 passed; `CrossScoket_Demo` 16/16 passed.
+- Primary verification is Windows x64. Linux/BSD backends rely on the corresponding CrossSocket-FPC drivers and should be verified on target hosts.
+- `Z.Define.inc` retains one residual non-target-platform conditional branch mentioning `PhysicsIO_On_Indy`; it is outside the Windows/Linux/BSD compile paths, and v1.0.0 does not support Indy.
+
+## Documentation map
+
+- [README (中文)](https://github.com/PassByYou888/zNetV2/blob/main/README.md)
+- [README (English)](https://github.com/PassByYou888/zNetV2/blob/main/README_EN.md)
+- [docs/README.md — documentation center](https://github.com/PassByYou888/zNetV2/blob/main/docs/README.md)
+- [01 Overview](https://github.com/PassByYou888/zNetV2/blob/main/docs/01-Overview.md)
+- [02 QuickStart](https://github.com/PassByYou888/zNetV2/blob/main/docs/02-QuickStart.md)
+- [03 Network](https://github.com/PassByYou888/zNetV2/blob/main/docs/03-Network.md)
+- [04 C4](https://github.com/PassByYou888/zNetV2/blob/main/docs/04-C4.md)
+- [05 ZDB2 and FS3](https://github.com/PassByYou888/zNetV2/blob/main/docs/05-ZDB2-FS3.md)
+- [06 Core Runtime](https://github.com/PassByYou888/zNetV2/blob/main/docs/06-Core-Runtime.md)
+- [07 Tools and Migration](https://github.com/PassByYou888/zNetV2/blob/main/docs/07-Tools-Migration.md)
+- [08 Demos](https://github.com/PassByYou888/zNetV2/blob/main/docs/08-Demos.md)
+- [09 FAQ](https://github.com/PassByYou888/zNetV2/blob/main/docs/09-FAQ.md)
+- [10 Secondary Library and Pascal Naming Rewrite](https://github.com/PassByYou888/zNetV2/blob/main/docs/10-Secondary-Library.md)
+
+## License
+
+MIT — Copyright © 2026 老张. See [LICENSE](https://github.com/PassByYou888/zNetV2/blob/main/LICENSE). External binary components such as the ZDB2 engine are covered by their own notices in the repository.

@@ -137,7 +137,7 @@ Follow the [Z-AgentHub client integration guide](https://github.com/PassByYou888
 
 - Lazarus / Free Pascal (`lazbuild` or the IDE)
 - `LingoFuse64.dll` / `liblingofuse.so` / `liblingofuse.dylib` on `PATH` or beside the executable
-- Check out the `zNetV2` submodule (it provides shared Pascal units such as `Z.Json`)
+- The `zNetV2/` library source is bundled in-repo (it provides shared Pascal units such as `Z.Json`; no submodule needed)
 
 ### 3. Build and run the probe
 
@@ -160,7 +160,7 @@ The probe supports `--endpoint`, `--app`, `--token`, `--timeout`, `--session`, `
 | `src/pascal_agent_service.lpr/.lpi` | Tool-service beacon example |
 | `src/CreateHealthCheck/` | Native LCL tool-provider example |
 | `src/lingofuse_*.pas` | LingoFuse Pascal binding helper units |
-| `zNetV2/` | Pascal foundation library submodule |
+| `zNetV2/` | Bundled complete Pascal foundation library source (no submodule) |
 
 ---
 

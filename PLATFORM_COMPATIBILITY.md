@@ -16,7 +16,7 @@ Pascal 客户端与原生工具提供者仓库；智能体运行时由 Z-AgentHu
 
 - Lazarus / Free Pascal
 - LingoFuse 原生动态库（随平台提供）
-- `zNetV2` 子模块（`Z.Json` 等基础单元）
+- 仓库内置的 `zNetV2/` 完整库源码（`Z.Json` 等基础单元，无需子模块）
 - 正在运行的 Z-AgentHub LingoFuse 服务端
 
 ## 验证命令

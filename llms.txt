@@ -28,7 +28,7 @@
 - `src/pascal_agent_api.*`: Pascal arithmetic tool-provider example.
 - `src/pascal_agent_service.*`: tool-provider beacon example.
 - `src/CreateHealthCheck/`: native LCL tool-provider example.
-- `zNetV2/`: Pascal base library submodule.
+- `zNetV2/`: bundled Pascal base library source (vendored in-repo, no submodule).
 
 ## Cross-language peers
 
