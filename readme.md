@@ -1,4 +1,4 @@
-# pasAgent — Pascal Client for Z-AgentHub (v1 Lineage)
+# pasAgent — Z-AgentHub 的 Pascal 客户端（v1 线）
 
 > **Z 系开源项目导航**：本项目属于 Z 系开源生态。项目入口 [github.com/PassByYou888/Z-AgentHub](https://github.com/PassByYou888/Z-AgentHub) · 能力与下载总览 [zpascal.net](https://zpascal.net/) · 桌面工作台 [Z-Studio](https://zpascal.net/zstudio.html) · 开源主页 [GitHub @PassByYou888](https://github.com/PassByYou888) · 问题反馈 [Issues](https://github.com/PassByYou888/LingoFuse-pasAgent/issues)
 
