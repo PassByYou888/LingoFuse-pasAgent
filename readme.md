@@ -139,7 +139,7 @@ end;
 
 - Lazarus / Free Pascal（`lazbuild` 或 IDE）
 - `LingoFuse64.dll` / `liblingofuse.so` / `liblingofuse.dylib` 位于 `PATH` 或可执行文件同目录
-- 检出 `zNetV2` 子模块（提供 `Z.Json` 等公共 Pascal 单元）
+- 仓库已内置 `zNetV2/` 库源码（提供 `Z.Json` 等公共 Pascal 单元，无需子模块）
 
 ### 3. 编译并运行探针
 
@@ -162,7 +162,7 @@ lazbuild src\pasagent_hub_probe.lpi
 | `src/pascal_agent_service.lpr/.lpi` | 工具服务信标示例 |
 | `src/CreateHealthCheck/` | 原生 LCL 工具提供者示例 |
 | `src/lingofuse_*.pas` | LingoFuse Pascal 绑定辅助单元 |
-| `zNetV2/` | Pascal 基础库子模块 |
+| `zNetV2/` | 内置的 Pascal 基础库完整源码（无需子模块） |
 
 ---
 
