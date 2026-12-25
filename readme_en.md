@@ -1,6 +1,6 @@
 # pasAgent — Pascal Client for Z-AgentHub (v1 Lineage)
 
-[简体中文](readme.md) | English
+[Chinese](readme.md) | English
 
 > **Development philosophy: human-centered, AI-assisted.** You can take this repository and continue development without AI, using the source code, documentation and standard engineering workflows.
 
@@ -152,15 +152,13 @@ The probe supports `--endpoint`, `--app`, `--token`, `--timeout`, `--session`, `
 
 ## Repository layout
 
-| Path | Purpose |
-| --- | --- |
-| `src/pasagent_hub_client.pas` | Z-AgentHub Pascal client |
-| `src/pasagent_hub_probe.lpr/.lpi` | Unified-protocol interoperability probe |
-| `src/pascal_agent_api.lpr/.lpi` | Native tool-provider example |
-| `src/pascal_agent_service.lpr/.lpi` | Tool-service beacon example |
-| `src/CreateHealthCheck/` | Native LCL tool-provider example |
-| `src/lingofuse_*.pas` | LingoFuse Pascal binding helper units |
-| `zNetV2/` | Bundled complete Pascal foundation library source (no submodule) |
+- `src/pasagent_hub_client.pas` — Z-AgentHub Pascal client
+- `src/pasagent_hub_probe.lpr/.lpi` — Unified-protocol interoperability probe
+- `src/pascal_agent_api.lpr/.lpi` — Native tool-provider example
+- `src/pascal_agent_service.lpr/.lpi` — Tool-service beacon example
+- `src/CreateHealthCheck/` — Native LCL tool-provider example
+- `src/lingofuse_*.pas` — LingoFuse Pascal binding helper units
+- `zNetV2/` — Bundled complete Pascal foundation library source (no submodule)
 
 ---
 
