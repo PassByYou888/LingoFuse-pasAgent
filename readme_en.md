@@ -1,5 +1,9 @@
 # pasAgent — Pascal Client for Z-AgentHub (v1 Lineage)
 
+> **Z-series open-source navigation**: this project is part of the Z-series open-source ecosystem. Project entry [github.com/PassByYou888/Z-AgentHub](https://github.com/PassByYou888/Z-AgentHub) · Capability and download overview [zpascal.net](https://zpascal.net/) · Desktop workbench [Z-Studio](https://zpascal.net/zstudio.html) · GitHub [@PassByYou888](https://github.com/PassByYou888) · Feedback [Issues](https://github.com/PassByYou888/LingoFuse-pasAgent/issues)
+
+> Chinese version: [readme.md](readme.md) | English version: [readme_en.md](readme_en.md)
+
 [Chinese](readme.md) | English
 
 > **Development philosophy: human-centered, AI-assisted.** You can take this repository and continue development without AI, using the source code, documentation and standard engineering workflows.
